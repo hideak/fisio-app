@@ -1,9 +1,5 @@
-import Centralizer from "@/components/layout/centralizer";
+import PatientsPage from "@/components/pages/app/patients/patients-page";
 
-export default function Patients() {
-  return (
-    <Centralizer>
-      Pacientes
-    </Centralizer>
-  )
+export default function Page() {
+  return <PatientsPage />;
 }

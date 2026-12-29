@@ -1,9 +1,5 @@
-import Centralizer from "@/components/layout/centralizer";
+import HomePage from "@/components/pages/app/home/home-page";
 
-export default function Home() {
-  return (
-    <Centralizer>
-      Início
-    </Centralizer>
-  )
+export default function Page() {
+  return <HomePage />;
 }

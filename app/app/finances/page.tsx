@@ -1,9 +1,5 @@
-import Centralizer from "@/components/layout/centralizer";
+import FinancesPage from "@/components/pages/app/finances/finances-page";
 
-export default function Finaces() {
-  return (
-    <Centralizer>
-      Finanças
-    </Centralizer>
-  )
+export default function Page() {
+  return <FinancesPage />;
 }

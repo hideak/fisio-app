@@ -1,9 +1,5 @@
-import Centralizer from "@/components/layout/centralizer";
+import MenuPage from "@/components/pages/app/menu/menu-page";
 
-export default function Menu() {
-  return (
-    <Centralizer>
-      Menu
-    </Centralizer>
-  )
+export default function Page() {
+  return <MenuPage />;
 }

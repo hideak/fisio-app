@@ -1,9 +1,5 @@
-import Centralizer from "@/components/layout/centralizer";
+import SchedulePage from "@/components/pages/app/schedule/schedule-page";
 
-export default function Schedule() {
-  return (
-    <Centralizer>
-      Agenda
-    </Centralizer>
-  )
+export default function Page() {
+  return <SchedulePage />;
 }
